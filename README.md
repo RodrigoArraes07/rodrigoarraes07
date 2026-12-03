@@ -21,7 +21,7 @@ Estudante de **Engenharia de Software** com foco em **design e arquitetura de so
 | Repositório | Conteúdo |
 | --- | --- |
 | [**Labs AWS**](https://github.com/RodrigoArraes07/NOME-DO-REPOSITORIO) | Documentação dos laboratórios práticos de AWS, com os serviços configurados passo a passo |
-| **Visão Computacional** *(em breve)* | Projetos em Python e OpenCV: segmentação e contagem de objetos, comparação de descritores (histograma de cor e ORB), análise de textura (GLCM e LBP) e competição no Kaggle |
+| [**Visão Computacional**](https://github.com/RodrigoArraes07/computer-vision-studies) | Atividades da Capacitação em Visão Computacional (60 h), em Python com OpenCV e scikit-image: aquisição e filtragem de imagens, detecção de bordas, domínio da frequência, segmentação e contagem de moedas e comparação de descritores em um dataset próprio |
 
 ## 🛠️ Tecnologias
 
